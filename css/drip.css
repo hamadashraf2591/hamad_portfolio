@@ -1,0 +1,17 @@
+/* Gold drip headings (WORK style, readable) */
+.drip-head{
+  font-family:'Anton',sans-serif !important;
+  color:var(--gold) !important;
+  -webkit-text-stroke:0 !important;
+  position:relative;
+  display:inline-block;
+  filter:url(#goo-sm);
+  padding-bottom:.5em;
+  letter-spacing:6px !important;
+  word-spacing:14px;
+  line-height:1;
+}
+.drip-head span{color:var(--gold) !important}
+.drip-head .d{position:absolute;background:var(--gold);border-radius:50%;pointer-events:none}
+.drip-center{text-align:center}
+.sk-head .drip-head,.exp-left .drip-head{display:inline-block}

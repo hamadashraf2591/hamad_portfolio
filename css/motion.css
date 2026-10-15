@@ -1,0 +1,41 @@
+/* Cursor label (VIEW / OPEN) */
+.cursor{display:flex;align-items:center;justify-content:center;font-size:0;font-weight:600;letter-spacing:2px;color:#000;transition:width .3s,height .3s,font-size .3s,background .3s}
+.cursor.label{width:84px;height:84px;font-size:10px;background:var(--gold);mix-blend-mode:normal}
+
+/* Tilt cards */
+.tilt{transform-style:preserve-3d;will-change:transform;transition:box-shadow .4s}
+.tilt:hover{box-shadow:0 30px 60px -20px rgba(201,178,124,.25)}
+.tilt .lift{transform:translateZ(30px)}
+
+/* Magnetic */
+.mag{will-change:transform;display:inline-block}
+
+/* Button shine sweep */
+.btn-gold,.btn-ghost,.btn,.live{position:relative;overflow:hidden}
+.btn-gold::after,.btn-ghost::after,.btn::after{content:'';position:absolute;top:0;left:-120%;width:60%;height:100%;background:linear-gradient(120deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);transition:left .6s}
+.btn-gold:hover::after,.btn-ghost:hover::after,.btn:hover::after{left:160%}
+
+/* Nav letter slide-up */
+nav ul li a{overflow:hidden;display:inline-block;line-height:1.3}
+nav ul li a .l{display:inline-block;transition:transform .4s cubic-bezier(.76,0,.24,1)}
+nav ul li a .l.c{position:absolute;left:0;top:100%;color:var(--gold)}
+nav ul li a:hover .l{transform:translateY(-100%)}
+nav ul li a{position:relative}
+nav ul li a .w{position:relative;display:inline-block}
+
+/* Pills / stack / chips bounce */
+.pills span,.stack span,#skillTrack span,.xp-stack span{transition:transform .25s,background .3s,color .3s,border-color .3s}
+.pills span:hover,.stack span:hover,#skillTrack span:hover,.xp-stack span:hover{transform:translateY(-4px) scale(1.06);border-color:var(--gold);color:var(--gold)}
+
+/* Project image parallax */
+.proj-img img{will-change:transform;transition:opacity .6s}
+
+/* Hero word hover jiggle */
+.creative{transition:letter-spacing .4s}
+.creative:hover{letter-spacing:6px}
+.developer span{display:inline-block;transition:transform .3s,color .3s}
+.developer span:hover{transform:translateY(-10px) rotate(-6deg);color:var(--gold)}
+
+/* Edu / exp item slide */
+.edu-item,.exp-item,.mind li{transition:transform .3s}
+.edu-item:hover,.mind li:hover{transform:translateX(8px)}

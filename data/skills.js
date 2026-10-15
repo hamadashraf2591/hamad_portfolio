@@ -1,0 +1,26 @@
+// cat: frontend | programming | ai | tools
+const SKILLS = [
+  { n:"HTML", cat:"frontend", d:"Semantic, accessible document structure and modern web standards." },
+  { n:"CSS", cat:"frontend", d:"Responsive layouts, Flexbox, Grid, animations and custom properties." },
+  { n:"JavaScript", cat:"frontend", d:"ES6+, async programming, DOM manipulation and modern web APIs." },
+  { n:"React", cat:"frontend", d:"Component-based UI architecture, hooks and state management." },
+  { n:"GSAP", cat:"frontend", d:"Scroll-driven animations, timelines and smooth micro-interactions." },
+  { n:"Tailwind CSS", cat:"frontend", d:"Utility-first design systems, responsive and dark mode styling." },
+  { n:"Python", cat:"programming", d:"Scripting, automation, Flask APIs, data work and machine learning." },
+  { n:"C++", cat:"programming", d:"Core CS fundamentals, memory management and algorithmic problem-solving." },
+  { n:"Data Structures & Algorithms", cat:"programming", d:"Arrays, linked lists, trees, graphs, sorting and complexity analysis." },
+  { n:"Object-Oriented Programming", cat:"programming", d:"Classes, inheritance, polymorphism and clean object design." },
+  { n:"MySQL", cat:"programming", d:"Relational database design and everyday SQL queries." },
+  { n:"Flask", cat:"programming", d:"Lightweight Python web backends and REST endpoints (AgriMind AI)." },
+  { n:"Machine Learning", cat:"ai", d:"Training and evaluating models in Python. IBM certified in ML with Python." },
+  { n:"AI API Integration", cat:"ai", d:"Connecting web apps with LLM provider APIs (OpenAI, Anthropic, Gemini)." },
+  { n:"Prompt Engineering", cat:"ai", d:"Structured prompts, JSON outputs and reliable LLM workflows. IBM certified." },
+  { n:"LangChain & AI Agents", cat:"ai", d:"Building tool-using AI agents and chains. Edureka certified." },
+  { n:"Data Analytics", cat:"ai", d:"Cleaning, exploring and visualizing data to support decisions." },
+  { n:"Git", cat:"tools", d:"Version control, branching workflows and clean commit history." },
+  { n:"GitHub", cat:"tools", d:"Repository hosting, collaboration and project deployment." },
+  { n:"VS Code", cat:"tools", d:"Primary IDE with customized debugging and extensions." },
+  { n:"REST APIs", cat:"tools", d:"Calling, testing and documenting REST endpoints." },
+  { n:"Figma", cat:"tools", d:"Wireframing, UI prototyping and responsive component design." },
+  { n:"Vercel / Render / PythonAnywhere", cat:"tools", d:"Deploying frontend and Python apps to production." }
+];
