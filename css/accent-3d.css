@@ -1,0 +1,76 @@
+﻿/* accent-3d.css - Name colour, headings 3D aur profile picture 3D */
+.intro-h{cursor:pointer;user-select:none}
+.prof-wording h3{cursor:pointer;user-select:none}
+.name-hint{margin-top:12px;font-size:11px;letter-spacing:2px;color:var(--gray)}
+.name-hint::before{content:'✦ ';color:var(--gold)}
+.intro-h span{
+  background:linear-gradient(92deg,var(--gold),var(--gold2),var(--gold)) !important;
+  -webkit-background-clip:text !important;background-clip:text !important;color:transparent !important;
+  filter:drop-shadow(0 6px 14px rgba(0,0,0,.35));
+  display:inline-block;transition:filter .4s;
+}
+.palette-picker{display:flex !important;align-items:center;gap:10px;margin-top:18px;flex-wrap:wrap}
+.palette-label{font-size:10px;letter-spacing:3px;color:var(--gray);font-weight:600}
+.palette-dot{
+  appearance:none;-webkit-appearance:none;
+  display:inline-flex;align-items:center;justify-content:center;
+  width:30px;height:30px;min-width:30px;min-height:30px;flex:0 0 auto;
+  border-radius:50%;border:2px solid rgba(255,255,255,.35);
+  cursor:pointer;padding:0;margin:0;box-sizing:border-box;
+  box-shadow:0 4px 12px rgba(0,0,0,.25);
+  transition:transform .25s, box-shadow .25s;
+}
+.palette-dot:hover{transform:scale(1.15)}
+.palette-dot.active{transform:scale(1.15);box-shadow:0 0 0 2px #111,0 0 0 4px var(--gold),0 6px 16px rgba(0,0,0,.35)}
+.sec-title,.sk-head h2,.exp-left h2{
+  color:var(--gold) !important;
+  text-shadow:0 2px 0 rgba(0,0,0,.45),0 4px 0 rgba(0,0,0,.22),0 12px 30px rgba(0,0,0,.35);
+  will-change:transform;
+}
+.intro-h{text-shadow:0 2px 0 rgba(0,0,0,.4),0 8px 24px rgba(0,0,0,.35)}
+#contact h2{color:var(--gold) !important}
+#contact h2 span{-webkit-text-stroke:1.5px var(--gold) !important;color:transparent !important}
+.prof-card h3,.card-h{color:var(--gold) !important}
+.about-right{perspective:1200px}
+.prof-img{perspective:1000px;transform-style:preserve-3d;overflow:visible !important;background:transparent}
+.prof-img-float{animation:profFloat 5s ease-in-out infinite}
+@keyframes profFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.prof-img-frame{
+  position:relative;overflow:hidden;border-radius:12px;aspect-ratio:5/4;
+  transform-style:preserve-3d;will-change:transform;
+  border:1px solid rgba(201,178,124,.45);
+  box-shadow:0 24px 50px rgba(0,0,0,.45),0 0 0 1px rgba(255,255,255,.05);
+}
+.prof-img-frame img{
+  width:100%;height:100%;object-fit:cover;object-position:center 20%;
+  transform:translate(calc(var(--px,0)*1%),calc(var(--py,0)*1%)) translateZ(18px) scale(1.08);
+  transition:transform .6s ease;
+}
+.prof-img-shine{
+  position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .3s;z-index:2;
+  background:radial-gradient(600px circle at var(--mx,50%) var(--my,50%),rgba(255,255,255,.30),transparent 45%);
+  mix-blend-mode:screen;
+}
+.prof-img:hover .prof-img-shine{opacity:1}
+.prof-img .loc-tag{transform:translateZ(42px);border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(6px)}
+.prof-badge{
+  position:absolute;z-index:3;padding:8px 14px;border-radius:30px;font-size:12px;
+  font-family:Consolas,monospace;background:rgba(0,0,0,.72);color:#fff;
+  border:1px solid rgba(201,178,124,.55);backdrop-filter:blur(6px);pointer-events:none;
+}
+.prof-badge-1{top:16px;left:16px}
+.prof-badge-2{top:16px;right:16px;background:var(--gold);color:#000;font-weight:700;border-color:var(--gold)}
+.prof-wording{perspective:800px;transform-style:preserve-3d}
+.prof-wording h3{transform:translateZ(28px);transition:transform .45s ease}
+.prof-wording .gold-txt{transform:translateZ(20px);transition:transform .45s ease}
+.prof-wording .gray-txt{transform:translateZ(14px);transition:transform .45s ease}
+.prof-card:hover .prof-wording h3{transform:translateZ(38px)}
+.prof-card:hover .prof-wording .gold-txt{transform:translateZ(28px)}
+.prof-card:hover .prof-wording .gray-txt{transform:translateZ(22px)}
+.prof-wording h3 .char{
+  display:inline-block;transform-style:preserve-3d;will-change:transform;
+  transition:transform .35s cubic-bezier(.34,1.56,.64,1),color .3s;
+}
+.prof-wording h3 .char:hover{transform:translateZ(30px) rotateX(-16deg) rotateY(12deg);color:var(--gold)}
+@media(max-width:640px){.prof-badge-2{display:none}}
+@media(prefers-reduced-motion:reduce){.prof-img-float{animation:none}}

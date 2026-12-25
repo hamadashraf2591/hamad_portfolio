@@ -1,46 +1,35 @@
 const PROJECTS = [
   {
+    label: "AI CHATBOT",
     num: "01",
-    label: "AI-POWERED AGRICULTURE ASSISTANT",
-    title: "AGRI<i>MIND</i> AI — FARMING THAT <i>THINKS.</i>",
-    hover: "AgriMind AI",
-    desc: "An AI-powered web application that helps farmers with crop insights, smart recommendations and data-driven decisions for better yield.",
-    stack: ["Python", "Flask", "AI / ML", "JavaScript"],
-    img: "assets/projects/agrimind.jpg",
-    live: "https://hamadashraf2591.pythonanywhere.com",
-    github: "https://github.com/hamadashraf2591"
+    title: "RETRO <i>AI</i> CHATBOT",
+    desc: "A retro-styled AI chatbot web app built with modern web technologies. Users can chat in a nostalgic, game-inspired interface powered by AI API integration and smart prompt handling.",
+    stack: ["HTML5", "CSS3", "JavaScript", "AI API Integration", "Prompt Engineering"],
+    github: "https://github.com/hamadashraf2591",
+    img: "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=80",
+    hover: "CHAT WITH AI",
+    live: "https://retro-ai-chatbot-theta.vercel.app"
   },
   {
+    label: "RESTAURANT WEBSITE",
     num: "02",
-    label: "HEALTH MONITORING SYSTEM",
-    title: "BIO<i>MONITOR</i> — HEALTH, <i>TRACKED.</i>",
-    hover: "BioMonitor",
-    desc: "A smart health monitoring system that tracks vitals, visualizes data and provides meaningful insights for better health decisions.",
-    stack: ["Python", "JavaScript", "Data Visualization"],
-    img: "assets/projects/biomonitor.jpg",
-    live: "https://github.com/hamadashraf2591/biomonitor",
-    github: "https://github.com/hamadashraf2591/biomonitor"
+    title: "FOODIES <i>RESTAURANT</i>",
+    desc: "A complete restaurant website for FOODIES with Home, Menu, About, Gallery and Chefs sections. Features table booking, cart interface, offer banners and a bold, delicious food-focused design.",
+    stack: ["HTML5", "CSS3", "JavaScript", "Responsive Design"],
+    github: "https://github.com/hamadashraf2591",
+    img: "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1200&q=80",
+    hover: "TASTE FOODIES",
+    live: "https://foodies-taupe-two.vercel.app"
   },
   {
+    label: "AI / PYTHON",
     num: "03",
-    label: "CONSTRUCTION COMPANY WEBSITE",
-    title: "NOVA <i>BUILDERS</i> & DEVELOPERS.",
-    hover: "Nova Builders",
-    desc: "A professional business website for a construction & development company — services, projects showcase and contact system.",
-    stack: ["HTML", "CSS", "JavaScript", "Node.js"],
-    img: "assets/projects/nova.jpg",
-    live: "https://nova-builders-developers.onrender.com",
-    github: "https://github.com/hamadashraf2591"
-  },
-  {
-    num: "04",
-    label: "MODERN FRONTEND APPLICATION",
-    title: "INTERFACES THAT <i>FEEL</i> ALIVE.",
-    hover: "Frontend App",
-    desc: "A responsive, fast and clean frontend application deployed on Vercel with a focus on UI clarity and smooth interactions.",
-    stack: ["React", "JavaScript", "CSS", "Vercel"],
-    img: "assets/projects/frontend.jpg",
-    live: "https://frontend-sigma-six-80.vercel.app",
-    github: "https://github.com/hamadashraf2591"
+    title: "AGRI<i>MIND</i> AI",
+    desc: "An AI-powered agriculture assistant with a Python Flask backend and REST APIs. Built to support farmers with practical crop guidance using machine learning and AI integration.",
+    stack: ["Python", "Flask", "REST APIs", "Machine Learning"],
+    github: "https://github.com/hamadashraf2591",
+    img: "https://images.unsplash.com/photo-1625246333195-78d9c38ad449?auto=format&fit=crop&w=1200&q=80",
+    hover: "SMART FARMING",
+    live: "https://github.com/hamadashraf2591"
   }
 ];

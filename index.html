@@ -4,12 +4,16 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Muhammad Hamad Ashraf — CS Student & Web Developer</title>
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('hamad-theme')||'dark';}catch(e){document.documentElement.dataset.theme='dark';}</script>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;500;600&family=Pacifico&family=Rubik+Glitch&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 <link rel="stylesheet" href="css/skills.css">
 <link rel="stylesheet" href="css/experience.css">
 <link rel="stylesheet" href="css/drip.css">
 <link rel="stylesheet" href="css/motion.css">
+<link rel="stylesheet" href="css/portfolio-3d.css">
+<link rel="stylesheet" href="css/theme.css">
+<link rel="stylesheet" href="css/accent-3d.css">
 </head>
 <body>
 <div class="cursor"></div>
@@ -25,7 +29,7 @@
   <feColorMatrix in="blur" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 20 -9" result="goo"/>
   <feComposite in="SourceGraphic" in2="goo" operator="atop"/></filter>
   <filter id="goo-sm"><feGaussianBlur in="SourceGraphic" stdDeviation="1.5" result="blur"/>
-  <feColorMatrix in="blur" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 18 -7" result="goo"/>
+  <feColorMatrix in="blur" mode="matrix" values="1 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 18 -7" result="goo"/>
   <feComposite in="SourceGraphic" in2="goo" operator="atop"/></filter>
 </svg>
 
@@ -47,9 +51,16 @@
       <li><a href="#experience">EXPERIENCE</a></li><li><a href="#certificates">CERTIFICATES</a></li>
       <li><a href="#contact">CONTACT</a></li>
     </ul>
+    <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">☀️</button>
     <div class="menu" id="menuBtn"><span></span><span></span></div>
   </nav>
   <div class="dot-float"></div>
+  <div id="hero-3d-wrap" aria-hidden="true"><canvas id="hero-3d"></canvas></div>
+  <div class="hero-orbit" aria-hidden="true"></div>
+  <div class="hero-orb orb-html orb-1" data-depth="18" role="button" tabindex="0" aria-label="HTML"><span class="ic">H5</span><span class="lb">HTML</span></div>
+  <div class="hero-orb orb-js orb-2" data-depth="22" role="button" tabindex="0" aria-label="JavaScript"><span class="ic">JS</span><span class="lb">JavaScript</span></div>
+  <div class="hero-orb orb-py orb-3" data-depth="16" role="button" tabindex="0" aria-label="Python"><span class="ic">Py</span><span class="lb">Python</span></div>
+  <div class="hero-orb orb-ai orb-4" data-depth="20" role="button" tabindex="0" aria-label="AI and ML"><span class="ic">AI</span><span class="lb">AI / ML</span></div>
   <div class="hero-center">
     <div class="creative">AI &amp; WEB</div>
     <div class="developer">DEVELOPER</div>
@@ -77,6 +88,16 @@
     <div class="intro-left reveal">
       <span class="pill-live"><i></i><span id="pFocus"></span></span>
       <h1 class="intro-h">Hi, I'm<br><span id="pName"></span>.</h1>
+      <div class="name-hint">Click my name to change the accent colour</div>
+      <div class="palette-picker" id="palettePicker" aria-label="Choose accent colour">
+        <span class="palette-label">ACCENT</span>
+        <button class="palette-dot active" data-index="0" style="background:#c9b27c" aria-label="Gold"></button>
+        <button class="palette-dot" data-index="1" style="background:#38bdf8" aria-label="Sky Blue"></button>
+        <button class="palette-dot" data-index="2" style="background:#f472b6" aria-label="Pink"></button>
+        <button class="palette-dot" data-index="3" style="background:#4ade80" aria-label="Mint Green"></button>
+        <button class="palette-dot" data-index="4" style="background:#a78bfa" aria-label="Violet"></button>
+        <button class="palette-dot" data-index="5" style="background:#fb923c" aria-label="Orange"></button>
+      </div>
       <p class="intro-p" id="pIntro"></p>
       <div class="intro-btns">
         <a href="#work" class="btn-gold">VIEW MY WORK ↓</a>
@@ -122,10 +143,22 @@
     </div>
     <div class="about-right">
       <div class="prof-card reveal">
-        <div class="prof-img"><img src="assets/img/me.jpg" alt=""><span class="loc-tag"><i></i>Sahiwal, Pakistan</span></div>
-        <h3 id="pName2"></h3>
-        <p class="gold-txt">🎓 Computer Science Student</p>
-        <p class="gray-txt">📍 <span id="pLoc2"></span></p>
+        <div class="prof-img prof-img-3d" id="profile3d">
+          <div class="prof-img-float">
+            <div class="prof-img-frame">
+              <img src="assets/img/me.jpg" alt="Muhammad Hamad Ashraf">
+              <div class="prof-img-shine"></div>
+            </div>
+          </div>
+          <span class="loc-tag"><i></i>Sahiwal, Pakistan</span>
+          <span class="prof-badge prof-badge-1">🎓 CS Student</span>
+          <span class="prof-badge prof-badge-2">✦ AI • WEB</span>
+        </div>
+        <div class="prof-wording">
+          <h3 id="pName2"></h3>
+          <p class="gold-txt">🎓 Computer Science Student</p>
+          <p class="gray-txt">📍 <span id="pLoc2"></span></p>
+        </div>
         <span class="open-tag" id="pStatus"></span>
         <ul class="mind" id="mindList"></ul>
         <a class="btn-gold" id="pCv2" href="cv.html" target="_blank">DOWNLOAD CV ↓</a>
@@ -234,5 +267,8 @@
 <script src="js/experience.js"></script>
 <script src="js/drip.js"></script>
 <script src="js/motion.js"></script>
+<script src="js/theme.js"></script>
+<script src="js/portfolio-3d.js"></script>
+<script src="js/accent-3d.js"></script>
 </body>
 </html>

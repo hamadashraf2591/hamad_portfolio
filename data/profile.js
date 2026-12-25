@@ -1,41 +1,92 @@
 const PROFILE = {
   name: "Muhammad Hamad Ashraf",
-  role: "CS Student & Web Developer",
+  role: "AI-Assisted Web Developer",
   location: "Sahiwal, Pakistan",
   locationShort: "Sahiwal, PK",
-  focus: "Web & AI",
+  focus: "Web Development & AI Integration",
   email: "hamadashraf2591@gmail.com",
-    cv: "cv.html",
+  cv: "cv.html",
   socials: {
     github: "https://github.com/hamadashraf2591",
     linkedin: "https://www.linkedin.com/in/m-hamad-ashraf-4b15a53a9",
-    whatsapp: "https://wa.me/923294502591",
-    instagram: "https://instagram.com/"
+    whatsapp: "",
+    instagram: ""
   },
-  intro: "I build web experiences and practical software with JavaScript & Python, and I am growing fast in machine learning and AI-powered applications.",
-  focusAreas: ["Modern Web Interfaces","Python & Machine Learning","AI-powered Applications"],
-  currentlyBuilding: "AI tools and responsive web apps",
-  status: "Open to opportunities & projects",
+  intro:
+    "I build responsive websites and practical web solutions for businesses, combining modern web technologies with AI-assisted development.",
+  focusAreas: [
+    "Business Website Development",
+    "Responsive Web Design",
+    "AI-Powered Web Applications"
+  ],
+  currentlyBuilding:
+    "Business websites and AI-powered applications",
+  status: "Open to supervised project inquiries",
   about: [
-    "I am a Computer Science undergraduate at COMSATS University Islamabad (Sahiwal Campus), based in Sahiwal, Pakistan, and genuinely passionate about software development, machine learning and the web.",
-    "My focus is on creating web applications that are fast, intuitive and visually refined. Rather than just following tutorials, I like taking real-world problems and building complete, usable solutions.",
-    "When I'm not writing code, I'm studying core CS fundamentals like data structures and algorithms, or tinkering with new AI APIs."
+    "I am Muhammad Hamad Ashraf, a Computer Science undergraduate at COMSATS University Islamabad, Sahiwal Campus, Pakistan. I am interested in web development, practical software solutions and artificial intelligence.",
+    "I enjoy building responsive websites, user-friendly interfaces and AI-powered applications. I use modern development tools and AI assistance to turn ideas into working web projects.",
+    "My current focus is improving my web development skills, building practical projects and helping small businesses establish a professional online presence."
   ],
   mindset: [
-    { t:"Learning Mindset", d:"Constantly refining fundamentals while building real software." },
-    { t:"Pragmatic Craft", d:"Striving for clean architecture, fast loads and honest code." }
+    {
+      t: "Continuous Learning",
+      d: "Improving my development skills through practical projects and consistent learning."
+    },
+    {
+      t: "Practical Solutions",
+      d: "Focusing on useful, responsive and user-friendly digital experiences."
+    }
   ],
   education: [
-    { degree:"BS Computer Science (BSCS)", inst:"COMSATS University Islamabad, Sahiwal Campus", years:"2024 — Present", score:"Currently pursuing", current:true },
-    { degree:"Intermediate (FSc / ICS)", inst:"YOUR COLLEGE NAME, Sahiwal", years:"2022 — 2024", score:"823 / 1100" },
-    { degree:"Matric (Science)", inst:"YOUR SCHOOL NAME, Sahiwal", years:"2020 — 2022", score:"867 / 1100" }
+    {
+      degree: "BS Computer Science (BSCS)",
+      inst: "COMSATS University Islamabad, Sahiwal Campus",
+      years: "2024 — Present",
+      score: "Currently in 5th Semester",
+      current: true
+    }
   ],
-  skills: ["HTML","CSS","JavaScript","React","GSAP","Python","C++","Object-Oriented Programming","Data Structures","MySQL","Git","GitHub","VS Code","REST APIs","Figma","Machine Learning","AI API Integration","Firebase"],
+  skills: [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "GSAP",
+    "Python",
+    "C++",
+    "MySQL",
+    "Machine Learning",
+    "AI API Integration",
+    "Prompt Engineering",
+    "Git & GitHub",
+    "REST APIs"
+  ],
   services: [
-    { ico:"⌘", t:"Frontend & Web Apps", d:"Responsive interfaces in HTML, CSS, JavaScript and React with emphasis on clarity and motion." },
-    { ico:"✦", t:"AI & LLM Workflows", d:"Python tooling, ML experiments and prompt-driven features that ship inside real products." },
-    { ico:"◐", t:"UI / UX Design", d:"Clean layouts with strong hierarchy, built in Figma and turned into pixel-perfect code." },
-    { ico:"⬡", t:"Problem Solving", d:"Strong CS fundamentals — algorithms, data structures and OOP in C++ / Python." }
+    {
+      ico: "⌘",
+      t: "Business Website Development",
+      d: "Responsive websites and landing pages for small businesses, shops and service providers."
+    },
+    {
+      ico: "✦",
+      t: "AI Chatbot Integration",
+      d: "Basic AI-powered chatbot integration using APIs such as Google Gemini."
+    },
+    {
+      ico: "◐",
+      t: "Website Design & Improvements",
+      d: "Clean layouts, mobile-friendly interfaces and improvements to existing websites."
+    },
+    {
+      ico: "⬡",
+      t: "Frontend Development",
+      d: "Building interactive web interfaces using HTML, CSS and JavaScript."
+    }
   ],
-  learning: ["Machine Learning (Python)","React Advanced Patterns","Data Structures & Algorithms","LLM / AI API Integration"]
+  learning: [
+    "JavaScript Development",
+    "React Fundamentals",
+    "Python Programming",
+    "AI API Integration",
+    "Web Development Best Practices"
+  ]
 };
